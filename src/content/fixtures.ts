@@ -87,7 +87,7 @@ export const matches: Match[] = [
   { id: "f27", kickoff: "2027-03-03T19:45", team: "first", competition: "NCEL Premier", opponent: "Worsbrough Bridge Athletic", venue: "A", postponed: true },
   { id: "f28", kickoff: "2026-11-24T19:30", team: "first", competition: "North Riding Senior Cup", opponent: "Redcar Athletic", venue: "A", score: [2, 2], penalties: [3, 0] },
   { id: "f29", kickoff: "2026-11-28T15:00", team: "first", competition: "NCEL Premier", opponent: "Rossington Main", venue: "H", score: [3, 0], attendance: 123, scorers: ["Michael Coulson (37 pen)", "Souleymane Coulibaly (57, 75)"] },
-  { id: "f30", kickoff: "2026-12-04T20:00", team: "first", competition: "NCEL Premier", opponent: "Golcar United", venue: "A" },
+  { id: "f30", kickoff: "2026-12-04T20:00", team: "first", competition: "NCEL Premier", opponent: "Golcar United", venue: "A", score: [3, 0], scorers: ["Nathan Dyer (63)", "Jackson Durham (69 og)", "Michael Coulson (77)"] },
   { id: "f31", kickoff: "2026-12-12T15:00", team: "first", competition: "NCEL Premier", opponent: "Albion Sports", venue: "H" },
   { id: "f32", kickoff: "2026-12-19T15:00", team: "first", competition: "NCEL Premier", opponent: "Keighley Town", venue: "A" },
   { id: "f33", kickoff: "2027-01-02T13:30", team: "first", competition: "NCEL Premier", opponent: "Knaresborough Town", venue: "H" },
