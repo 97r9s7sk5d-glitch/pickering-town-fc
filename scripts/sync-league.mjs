@@ -6,7 +6,7 @@
  *
  * From the club's NCEL page (every first-team game, all competitions, friendlies left out):
  *   - played games get their score, attendance, Pikes scorers and home/away;
- *   - postponed games are marked postponed;
+ *   - postponed games are marked postponed, and a rearranged one is unmarked once it's listed again on its new date;
  *   - upcoming games get the league's kick-off time and home/away;
  *   - a game that has moved to another date is moved, and a new game (e.g. a cup draw) is added.
  * From the league's tables page: the Premier Division rows (with W/D/L and goals) and the "updated" date.
@@ -198,8 +198,11 @@ function updateFixtures(source, games) {
     } else if (g.postponed) {
       m.postponed = true;
       delete m.score;
-    } else if (g.time && m.kickoff.slice(11) !== g.time && !m.score) {
-      m.kickoff = `${g.date}T${g.time}`;
+    } else {
+      // An ordinary upcoming fixture on the league's page, so not (or no longer) postponed: a postponed game the
+      // league has rearranged comes back as a fixture on its new date, and belongs in the fixtures list again.
+      if (!m.score) delete m.postponed;
+      if (g.time && m.kickoff.slice(11) !== g.time && !m.score) m.kickoff = `${g.date}T${g.time}`;
     }
     o.match = m;
     const after = serialise(m);
