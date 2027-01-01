@@ -4,6 +4,7 @@ import { navItems } from "@/components/SiteHeader";
 import { CookieSettingsButton } from "@/components/CookieBanner";
 import { club, contact, ground } from "@/content/club";
 import { siteCredit } from "@/content/site";
+import { buildYear } from "@/lib/now";
 
 export function SiteFooter() {
   return (
@@ -67,7 +68,7 @@ export function SiteFooter() {
       <div className="border-t border-line">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-4 py-5 text-xs text-muted sm:px-6">
           <p>
-            © {new Date().getFullYear()} {club.fullName}. Up the Pikes.
+            © {buildYear} {club.fullName}. Up the Pikes.
           </p>
           <ul className="flex flex-wrap gap-x-5 gap-y-2">
             <li>

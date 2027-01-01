@@ -3,6 +3,7 @@ import { ArrowRight, Trophy } from "lucide-react";
 import { Container, PageHeader, SectionHeading } from "@/components/ui";
 import { club, officials } from "@/content/club";
 import { honours, records, timeline } from "@/content/history";
+import { buildYear } from "@/lib/now";
 import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/club")({
@@ -19,7 +20,7 @@ function ClubPage() {
   return (
     <>
       <PageHeader eyebrow={`Est. ${club.founded}`} title="The club">
-        {new Date().getFullYear() - club.founded} years of football in {club.town}: from the York League to
+        {buildYear - club.founded} years of football in {club.town}: from the York League to
         Step 4 and back to the NCEL Premier Division.
       </PageHeader>
 
