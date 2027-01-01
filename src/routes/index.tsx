@@ -13,7 +13,7 @@ import { articles } from "@/content/news";
 import { firstTeamHeroPlayer, groundPhoto, ladiesHeroPlayer } from "@/content/squad";
 import { firstTeamTable } from "@/content/tables";
 import { form, formatDay, homeAway, kickoffDate, lastResult, nextMatch, outcome, penaltiesNote, scoreline } from "@/lib/matches";
-import { useNow } from "@/lib/now";
+import { buildYear, useNow } from "@/lib/now";
 import { seo } from "@/lib/seo";
 
 /** Tells Google the site's name (shown above results) and the club's other names. */
@@ -71,7 +71,7 @@ function HomePage() {
             </h1>
             <p className="animate-rise-late mt-6 max-w-lg text-lg leading-relaxed text-muted">
               Non-league football in the heart of Ryedale. {club.colours}, {ground.name}, and a club that has
-              been part of {club.town} for {new Date().getFullYear() - club.founded} years.
+              been part of {club.town} for {buildYear - club.founded} years.
             </p>
             <div className="animate-rise-late mt-8 flex flex-wrap gap-3">
               <Link
